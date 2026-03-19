@@ -54,7 +54,7 @@ enum class KeyLocation
     Unknown, /** We don't know the location */
     Other, /** We know the location, but it is somehow not covered by this enum */
     Computer, /** The key is on this computer */
-    HardwareToken /** The key is on a dedicated hardware token, either a smartcard or a dedicated usb token (e.g. gnuk, nitrokey or yubikey) */
+    HardwareToken /** The key is on a dedicated hardware token, either a card or a dedicated usb token (e.g. gnuk, nitrokey or yubikey) */
 };
 
 class POPPLER_PRIVATE_EXPORT X509CertificateInfo

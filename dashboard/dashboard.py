@@ -968,16 +968,22 @@ class DashboardManager:
             LIMIT 3
         """)
         top_skills = cursor.fetchall()
-        if top_skills:
-            skills_text = f"Most in-demand skills: Python ({top_skills[0][1]} resumes), Java ({top_skills[1][1]} resumes), Express ({top_skills[2][1]} resumes)"
-            insights.append({
-                'title': 'Top Skills',
-                'icon': '💡',
-                'description': f"Most in-demand skills: {skills_text}",
-                'trend_class': 'trend-up',
-                'trend_icon': '🔝',
-                'trend_value': f"Top {len(top_skills)}"
-            })
+        if top_skills and len(top_skills) > 0:
+            skills_list = []
+
+            for skill in top_skills:
+               skills_list.append(f"{skill[0]} ({skill[1]} resumes)")
+
+        skills_text = ", ".join(skills_list)
+
+        insights.append({
+        'title': 'Top Skills',
+        'icon': '💡',
+        'description': f"Most in-demand skills: {skills_text}",
+        'trend_class': 'trend-up',
+        'trend_icon': '🔝',
+        'trend_value': f"Top {len(top_skills)}"
+    })
         
         return insights
 

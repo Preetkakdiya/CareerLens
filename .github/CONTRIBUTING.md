@@ -2,19 +2,15 @@
 
 Thank you for your interest in contributing to **Smart Resume Analyzer AI**! This project aims to revolutionize how resumes are analyzed using advanced AI techniques. Let's make it even better together!
 
-
-
 <div align="center">
 
 <!--![Smart Resume Analyzer AI](https://via.placeholder.com/300x150?text=Smart+Resume+Analyzer+AI)-->
 
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](https://github.com/Hunterdii/Smart-AI-Resume-Analyzer)
 [![Made With Python](https://img.shields.io/badge/Made%20With-Python-blue?style=flat-square&logo=python)](https://github.com/Hunterdii/)
-[![Fork and Star](https://img.shields.io/badge/💜-Fork%20&%20Star%20this%20repo-blueviolet?style=flat-square)](https://github.com/Hunterdii/Smart-AI-Resume-Analyzer)
+[![Fork and Star](https://img.shields.io/badge/💜-Fork%20&%20Star%20this%20repo-blueviolet?style=flat-square)](https://github.com/Hunterdii/-AI-Resume-Analyzer)
 
 </div>
-
-
 
 ## 🛠️ Getting Started
 
@@ -44,8 +40,6 @@ git checkout -b feature/your-feature-name
 
 _Tip: Use descriptive branch names like `fix/data-cleaning` or `feature/resume-score-improvement`._
 
-
-
 ## 🚀 Code Contribution
 
 - **Follow the Code Style**: Consistent and clean code helps maintain readability and ease of maintenance.
@@ -59,6 +53,7 @@ _Tip: Use descriptive branch names like `fix/data-cleaning` or `feature/resume-s
 ### 📝 Pull Request Process
 
 1. **Sync with Upstream**:
+
    ```bash
    git fetch upstream
    git merge upstream/main
@@ -72,8 +67,6 @@ _Tip: Use descriptive branch names like `fix/data-cleaning` or `feature/resume-s
 3. **Review & Feedback**:
    - Address requested changes in a timely manner for a smooth review process.
 
-
-
 ## 📖 Documentation
 
 Updating documentation is essential! Ensure new features or major updates are reflected in:
@@ -86,23 +79,17 @@ Updating documentation is essential! Ensure new features or major updates are re
 
 Check out [this section](./#-contributing) or ask in [community discussions](https://github.com/Hunterdii/Smart-AI-Resume-Analyzer/discussions).
 
-
-
 ## 💡 Style Guide for Contributions
 
 - **Code**: Follow existing conventions and best practices.
 - **Documentation**: Keep it clear, simple, and up-to-date.
 - **Commit Messages**: Keep them descriptive and informative.
 
-
-
 ## 📬 Community Guidelines
 
 - **Respect**: Treat all contributors with kindness and professionalism.
 - **Ethical Use**: Ensure all AI models and data are used responsibly.
 - **Start Small**: New contributors can begin with issues labeled `good first issue`.
-
-
 
 Thank you for contributing to **Smart Resume Analyzer AI**! Your effort helps make resume analysis smarter and more efficient.
 

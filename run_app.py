@@ -11,7 +11,7 @@ import platform
 
 def main():
     """Main function to set up chromedriver and run the application"""
-    print("Starting Smart AI Resume Analyzer...")
+    print("Starting careerlens...")
     
     # Run the chromedriver setup script silently
     setup_script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "setup_chromedriver.py")
